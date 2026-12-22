@@ -1,0 +1,9 @@
+[package]
+name = "common"
+version.workspace = true
+edition.workspace = true
+description = "Shared domain events, topic constants, and runtime helpers for pgstream-axum-demo"
+
+[dependencies]
+serde.workspace = true
+tracing-subscriber.workspace = true

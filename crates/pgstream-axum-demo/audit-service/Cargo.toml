@@ -1,0 +1,11 @@
+[package]
+name = "audit-service"
+version.workspace = true
+edition.workspace = true
+description = "Consumer service that records immutable compliance audit trails for transactions"
+
+[dependencies]
+common.workspace = true
+pgstream-client.workspace = true
+tokio.workspace = true
+tracing.workspace = true

@@ -1,0 +1,14 @@
+[package]
+name = "transaction-service"
+version.workspace = true
+edition.workspace = true
+description = "Axum HTTP API producer service that publishes transaction.created events to pgstream"
+
+[dependencies]
+axum.workspace = true
+common.workspace = true
+pgstream-client.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+uuid.workspace = true

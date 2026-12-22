@@ -1,0 +1,11 @@
+[package]
+name = "notification-service"
+version.workspace = true
+edition.workspace = true
+description = "Consumer service that sends customer notifications with retry and DLQ handling"
+
+[dependencies]
+common.workspace = true
+pgstream-client.workspace = true
+tokio.workspace = true
+tracing.workspace = true

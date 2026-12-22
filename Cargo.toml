@@ -1,0 +1,24 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/pgstream-axum-demo/common",
+    "crates/pgstream-axum-demo/transaction-service",
+    "crates/pgstream-axum-demo/notification-service",
+    "crates/pgstream-axum-demo/analytics-service",
+    "crates/pgstream-axum-demo/audit-service",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+axum = "0.8"
+common = { path = "crates/pgstream-axum-demo/common" }
+pgstream-client = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1.40", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1", features = ["v4"] }
